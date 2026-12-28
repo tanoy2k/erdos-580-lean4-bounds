@@ -1,0 +1,10 @@
+name = "Erdos580"
+version = "1.0.0"
+defaultTargets = ["Erdos580.Certificate", "Erdos580.RootedPeeling", "Erdos580.AugmentedCore"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Erdos580"
